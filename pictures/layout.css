@@ -1,0 +1,39 @@
+.parent{
+    display: flex;
+    justify-content: center;
+    height: 30rem;
+    background-color: aqua;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    flex-direction: column;
+}
+    
+
+    o
+
+.child:nth-child(6){
+    background-color: red;
+    position: sticky;
+    display: inline;
+    left: 200px;
+    top: 50px;
+    order: 2;
+    flex-grow: 2;
+}
+
+.flex-container{
+    background-color: antiquewhite;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr) ;
+    gap: 10px;
+}
+.flex-item{
+    padding: 2rem;
+    width: auto;
+    height: 7rem;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

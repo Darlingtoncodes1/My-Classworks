@@ -1,0 +1,55 @@
+section {
+    background-color: red;
+}
+
+.one {
+    background-color: blue;
+    color: yellow;
+}
+.two {
+    color: white;
+}
+#two {
+    background-color: green;
+}
+.inp{
+    padding: 10px;
+    border: 2px solid;
+
+}
+.inp::placeholder{
+    color: red
+}
+.inp[type='number']{
+    border:4px dashed;
+}
+h1,h2,h3,h4{
+    font-size: xx-large;
+    color: aliceblue;
+    font-family:"arial","helvectica" sans-serif;
+    font-weight: 10000;
+}
+.container p{
+    color: rgba(50.210,73,0.4)
+}
+}button{
+    padding: 10px;
+    background-color: aquamarine;
+    border: none;
+    color: white;
+}
+button:hover {
+    background-color: aquamarine;
+    border: none;
+    color: white;
+}
+a:link{
+    color: blue;
+    text-decoration: none;
+}
+.unvisited :{
+    color: green;
+}
+.unvisited:visited{
+    color:orange
+}

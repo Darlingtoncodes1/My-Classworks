@@ -1,0 +1,160 @@
+:root{
+    --main: #3a4764;
+    --text-color:#fff;
+    --text-nav: #fff;
+    --input-back: #182034;
+    --section-back: #232c43;
+    --button-color:#444b5a;
+    --calc-shadow:#93261a;
+    --calk-back:#d03f2f;
+    --reset-back:#637097;
+    --reset-shadow:#404e72;
+    --button-2-color:#fff;
+    --button-shadow:#b4a597;
+}
+@import url("http://fonts.google.com/specimen/league+spartan");
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--main);
+    font-family: [league spartan];
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+.container {
+    width: 40%;
+
+    .nav{
+        display: flex;
+        justify-content: space-between;
+        margin: 20px 0;
+        color: var(--text-color);
+
+        .control{
+            display: flex;
+            gap: 10px;
+            font-size: 16px;
+        }
+    }
+}
+.dots {
+    display: flex;
+    gap: 10px;
+}
+.rect {
+    background-color: var(--input-back);
+    width: 3.5rem;
+    height: 0.8rem;
+    border-radius: 50px;
+    display: flex;
+    padding: 8px 5px;
+    align-items: center;
+}
+.circle{
+    width: 0.6rem;
+    height: 0.6rem;
+    background-color: var(--calk-back);
+    border-radius: 50%;
+    position: relative;
+}
+#result{
+    width: 100%;
+    height: 5rem;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+    background-color: var(--input-back);
+    color: var(--text-color);
+    padding: 20px;font-size: 35px;
+    font-weight: 700;
+    text-align: right;
+    overflow-x: scroll;
+}
+.btn-container{
+    background-color: var(--section-back);
+    margin: 0;
+    border-radius: 8px;
+}
+.top{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 15px;
+    gap: 10%;
+}
+.top button{
+    padding: 10px;
+    font-size: 25px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--button-2-color);
+    color: var(--button-color);
+    box-shadow: 0 4px 0 var(--button-shadow);
+}
+.bot{
+    display: flex;
+    padding: 15px;
+    border:  none;
+    border-radius: 8px;
+    font-size: 25px;
+    font-weight: 700;
+}
+.bot button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 25px;
+    font-weight: 700;
+}
+.delete, .reset{
+    background-color: var(--reset-back)!important;
+    color: var(--text-color) !important;
+    box-shadow: 0 4px 0 var(--reset-shadow) !important;
+    
+}
+.calc {
+    background-color: var(--calc-back);
+    color: var(--text-color);
+    box-shadow: 0 4px 0 var(--calc-shadow);
+}
+#dark-view, #light-view, #color-view {
+    cursor: pointer;
+}
+body.light-view {
+     --main: #e6e6e6;
+    --text-color:#0f0f;
+    --text-nav: #0f0f0f;
+    --input-back: #ededed;
+    --section-back: #d1cccc;
+    --button-color:#35352c;
+    --calc-shadow:#93261a;
+    --calk-back:#893901;
+    --reset-back:#377f65;
+    --reset-shadow:#404e72;
+    --button-2-color:#fff;
+    --button-shadow:#b4a597;
+}
+body.color-view {
+
+     --main: #e6e6e6;
+    --text-color:#232c43;
+    --text-nav: #0f0f0f;
+    --input-back: #784890;
+    --section-back: #FF8C00;
+    --button-color:#54c5;
+    --calc-shadow:#93261a;
+    --calk-back:#893901;
+    --reset-back:#784890;
+    --reset-shadow:#404e72;
+    --button-2-color:#fff;
+    --button-shadow:#b4a597;
+}

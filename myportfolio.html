@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myportfolio</title>
+    <link rel="stylesheet"href="stylesheetforportfolio.css">
+</head>
+<body>
+<div id="header" >
+    <div class="container">
+        <nav>
+            <img src="/contact mail.html/darlingtonlogo.png" class="logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <p>UI/UX Designer</p>
+            <h1>Hello, i am <span>Darlington </span> <br>from Port Harcourt,Nigeria</h1>
+        </div>
+    </div>
+</div>
+----------about--------
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1"></div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam repellat molestias itaque, delectus accusamus dignissimos minima error ex corrupti dolorem nobis ut vero suscipit sit, deserunt impedit laboriosam, fugit blanditiis?</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab"(skills)>Skills</p>
+                    <p class="tab-links"onclick="opentab"(Experience)>Experience</p>
+                    <p class="tab-links"onclick="opentab"(Education)>Education</p>
+                </div>
+             <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>UI/UX</span><br>Designing Web/App interfaces</li>
+                    <li><span>Web Development</span><br>Web/App Development</li>
+                    <li><span>App Development</span><br>Building Android/iOS apps</li>
+                </ul>
+             </div>
+               <div class="tab-contents" id="Experience">
+                <ul>
+                    <li><span>2025-current</span><br>Designing Web/App interfaces training at Haletech Services</li>
+                    <li><span>2023-2024</span><br>Business Development Assistant at Reddington's Academy</li>
+                    
+                </ul>
+             </div>
+               <div class="tab-contents" id="Education">
+                <ul>
+                    <li><span>2023-2026</span><br>Peaceland University</li>
+                    <li><span>2016-2020</span><br>South-West State University,Kursk</li>
+                    <li><span>2019-2022</span><br>Estam University Benin</li>
+                    
+
+                </ul>      
+             </div>
+            </div>
+    </div>
+</div>
+<script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classlist.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classlist.remove("active-link");
+
+    }
+</script>
+  
+    
+</body>
+</html>

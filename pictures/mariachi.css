@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    padding: 10px;
+    background-color: rgb(36,3,68);
+    
+    ul {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        
+        a{
+            text-decoration: none;
+            li{
+                color:white;
+                list-style: none;
+                font-family: 18px;
+            }
+        }
+    }
+}
+.home{
+    background: linear-gradient(to right,rgba(0,0,0.3), rgba(0, 1, 1, 0.7));
+    background-image: url(./image\ 3.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    
+    color: white;
+    height:50vh;
+    display:flex;
+    padding: 40px;
+
+    article{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 20px;
+
+        img{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+        h1{
+            font-size: 35px;
+        }
+        p{
+            font-size: 18px;
+            width: 60vw;
+            text-align: justify;
+        }
+        button{
+            padding: 10px 50px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 50px;
+            border: none;
+            background-color: rgb(224, 218, 159);
+            color: rgb(36, 3, 68);
+
+        }
+
+
+    }
+
+}
+.offer{
+    img{
+        width: 200px; ;
+        height: 200px;
+        border-radius:50% 50% 50% 0 ;
+    }
+    button{
+        padding: 10px 50px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 50px;
+        border:none;
+        background-color: lightpink;
+        color: green;
+    }
+}
+.about{
+    button{
+        padding: 10px 50px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 50px;
+        border:none;
+        background-color:black;
+        color: green;
+
+
+    }
+}

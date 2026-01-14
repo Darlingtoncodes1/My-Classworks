@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+    <link rel="stylesheet" href="calculator.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="nav">
+        <h2>Calculator</h2>
+        <div class="control">
+          <h3>Theme</h3>
+          <div class="theme">
+            <div class="dots">
+              <p id="dark-view">1</p>
+              <p id="light-view">2</p>
+              <p id="color-view">3</p>
+            </div>
+            <div class="rect">
+              <div class="circle"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <input type="text" name="calculator" readonly id="result" />
+
+      <main class="btn-container">
+        <section class="top">
+          <button class="number" onclick="appendToResult('7')">7</button>
+          <button class="number"onclick="appendToResult('8')">8</button>
+          <button class="number"onclick="appendToResult('9')">9</button>
+          <button class="delete" onclick="deleteResult()">Del</button>
+          <button class="number"onclick="appendToResult('4')">4</button>
+          <button class="number"onclick="appendToResult('5')">5</button>
+          <button class="number"onclick="appendToResult('6')">6</button>
+          <button class="func" onclick="appendToResult('+')">+</button>
+          <button class="number" onclick="appendToResult('1')">1</button>
+          <button class="number"onclick="appendToResult('2')">2</button>
+          <button class="number"onclick="appendToResult('3')">3</button>
+          <button class="func" onclick="appendToResult('-')">-</button>
+          <button class="number" onclick="appendToResult('.')">.</button>
+          <button class="number"onclick="appendToResult('0')">0</button>
+          <button class="func" onclick="appendToResult('/')">/</button>
+          <button class="func" onclick="appendToResult('*')">x</button>
+        </section>
+        <section class="bot">
+          <button class="reset"onclick="resetREsult()">Reset</button>
+          <button class="calc" onclick="calculate()">=</button>
+        </section>
+      </main>
+    </main>
+    <script src="calculator.js"></script>
+  </body>
+</html>
